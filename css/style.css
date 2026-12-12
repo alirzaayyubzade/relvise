@@ -855,6 +855,7 @@ header {
 
 @media (max-width:768px) {
     header {
+        background-size: contain;
         height: 930px;
 
         .hero-container {
@@ -909,6 +910,7 @@ header {
 
 @media (max-width:640px) {
     header {
+        background-size: cover;
         height: fit-content;
         padding-bottom: 1rem;
 
